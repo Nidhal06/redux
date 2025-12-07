@@ -1,0 +1,72 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap");
+
+:root {
+  font-family: "Space Grotesk", "Manrope", "Segoe UI", sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color: #e2e8f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --bg-primary: #030712;
+  --bg-secondary: #0f172a;
+  --card: rgba(7, 11, 22, 0.75);
+  --border: rgba(255, 255, 255, 0.1);
+  --accent: #c084fc;
+  --accent-strong: #7c3aed;
+  --muted: #94a3b8;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 20%, #111827 0%, #030712 55%, #020617 100%);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-x: hidden;
+}
+
+body::before,
+body::after {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(124, 58, 237, 0.45), transparent 70%);
+  filter: blur(6px);
+  z-index: 0;
+}
+
+body::before {
+  top: -120px;
+  right: -80px;
+}
+
+body::after {
+  bottom: -160px;
+  left: -60px;
+  background: radial-gradient(circle, rgba(14, 165, 233, 0.45), transparent 70%);
+}
+
+#root {
+  width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+  font-size: 1rem;
+}
